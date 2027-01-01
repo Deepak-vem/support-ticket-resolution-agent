@@ -1,0 +1,38 @@
+[project]
+name = "support-ticket-agent-backend"
+version = "0.1.0"
+description = "FastAPI backend for the Support Ticket Resolution Agent"
+readme = { text = "See the repository README.md for setup and usage.", content-type = "text/plain" }
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "sqlalchemy>=2.0.30",
+  "psycopg[binary]>=3.2.1",
+  "pydantic>=2.8.2",
+  "pydantic-settings>=2.4.0",
+  "python-multipart>=0.0.9",
+  "openai>=1.52.0",
+  "chromadb>=0.5.5,<1.0",
+  "rq>=1.16.2",
+  "redis>=5.0.8",
+  "pdfplumber>=0.11.4",
+  "pymupdf>=1.24.10",
+  "langdetect>=1.0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "httpx>=0.27",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,7 @@
+Title: BIOS and Boot Error Guide
+
+Error: No Bootable Device Fix: 1. Enter BIOS (Press F2 at startup). 2.
+Check boot order. 3. Ensure SSD is detected.
+
+Error: Blue Screen (BSOD) Fix: 1. Note error code. 2. Boot in Safe Mode.
+3. Update drivers. 4. Run Windows memory diagnostic.

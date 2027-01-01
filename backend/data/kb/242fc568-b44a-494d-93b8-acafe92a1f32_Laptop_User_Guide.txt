@@ -1,0 +1,30 @@
+Title: Laptop User Guide – Model LX-15
+
+1.  Getting Started
+
+-   Press the power button for 3 seconds to turn on.
+-   First boot setup requires Wi-Fi connection.
+-   Create a local or Microsoft account.
+
+2.  Battery Usage
+
+-   Charge laptop using 65W USB-C charger.
+-   Full charge time: 2 hours.
+-   Average battery life: 8–10 hours.
+
+3.  Keyboard Shortcuts
+
+-   Fn + F5: Toggle Wi-Fi
+-   Fn + F6: Mute
+-   Fn + F8: Brightness down
+-   Fn + F9: Brightness up
+
+4.  Touchpad Controls
+
+-   Two-finger scroll
+-   Three-finger swipe: task view
+
+5.  Factory Reset
+
+-   Settings → System → Recovery → Reset this PC
+-   Choose “Keep my files” or “Remove everything”

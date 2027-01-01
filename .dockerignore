@@ -1,0 +1,12 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+.venv
+**/__pycache__
+**/*.db
+frontend/node_modules
+frontend/.next
+backend/data/kb/chroma_local
+backend/data/kb/ticket_attachments

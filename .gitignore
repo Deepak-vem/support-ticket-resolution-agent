@@ -1,0 +1,44 @@
+# --- Environment & secrets (never commit real values) ---
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Local data / runtime state ---
+*.db
+*.sqlite3
+backend/data/kb/chroma_local/
+backend/data/kb/ticket_attachments/
+# KB uploads are runtime data; the sample documents already tracked stay tracked.
+backend/data/kb/*_*
+!backend/data/kb/.gitkeep
+
+# --- Node / Next.js ---
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# --- Logs, OS, editors ---
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

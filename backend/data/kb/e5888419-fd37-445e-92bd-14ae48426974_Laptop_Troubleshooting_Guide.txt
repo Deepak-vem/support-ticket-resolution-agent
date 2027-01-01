@@ -1,0 +1,16 @@
+Title: Laptop Troubleshooting Guide – Model LX-15
+
+Issue: Laptop Not Turning On Possible causes: - Battery drained - Faulty
+charger - Hardware failure
+
+Fix: 1. Plug in charger. 2. Hold power button for 15 seconds. 3. Try
+different power outlet. 4. Contact support if issue persists.
+
+Issue: Laptop Overheating Possible causes: - Dust buildup - Background
+processes - Poor ventilation
+
+Fix: 1. Clean air vents. 2. Close unused applications. 3. Use cooling
+pad.
+
+Issue: Wi-Fi Not Connecting Fix: 1. Restart router. 2. Update network
+drivers. 3. Toggle Wi-Fi using Fn + F5.
